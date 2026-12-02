@@ -1,0 +1,181 @@
+[
+	{
+		"level": "INFO",
+		"source": "com.mellado.janken.jankenwebsite.controller.ArticleController.getAllArticles()",
+		"message": "GET request received: Fetching all articles.",
+		"timestamp": "2026-12-02 06:27:31"
+	},
+	{
+		"level": "INFO",
+		"source": "com.mellado.janken.jankenwebsite.controller.ArticleController.getAllArticles()",
+		"message": "GET request received: Fetching all articles.",
+		"timestamp": "2026-12-02 06:27:31"
+	},
+	{
+		"level": "DEBUG",
+		"source": "com.mellado.janken.jankenwebsite.controller.ArticleController.getAllArticles()",
+		"message": "Fetched 6 articles from the Janken database.",
+		"timestamp": "2026-12-02 06:27:31"
+	},
+	{
+		"level": "DEBUG",
+		"source": "com.mellado.janken.jankenwebsite.controller.ArticleController.getAllArticles()",
+		"message": "Fetched 6 articles from the Janken database.",
+		"timestamp": "2026-12-02 06:27:31"
+	},
+	{
+		"level": "INFO",
+		"source": "com.mellado.janken.jankenwebsite.controller.ArticleController.getAllArticles()",
+		"message": "Successfully retrieved articles, sending response.",
+		"timestamp": "2026-12-02 06:27:31"
+	},
+	{
+		"level": "INFO",
+		"source": "com.mellado.janken.jankenwebsite.controller.ArticleController.getAllArticles()",
+		"message": "Successfully retrieved articles, sending response.",
+		"timestamp": "2026-12-02 06:27:31"
+	},
+	{
+		"level": "INFO",
+		"source": "com.mellado.janken.jankenwebsite.controller.FightingCharacterController.getAllFightingCharacters()",
+		"message": "GET request received: Fetching all fighting characters.",
+		"timestamp": "2026-12-02 06:27:37"
+	},
+	{
+		"level": "INFO",
+		"source": "com.mellado.janken.jankenwebsite.controller.FightingGameController.getAllFightingGames()",
+		"message": "GET request received: Fetching all fighting games.",
+		"timestamp": "2026-12-02 06:27:37"
+	},
+	{
+		"level": "INFO",
+		"source": "com.mellado.janken.jankenwebsite.controller.FightingGameController.getAllFightingGames()",
+		"message": "GET request received: Fetching all fighting games.",
+		"timestamp": "2026-12-02 06:27:37"
+	},
+	{
+		"level": "INFO",
+		"source": "com.mellado.janken.jankenwebsite.controller.FightingCharacterController.getAllFightingCharacters()",
+		"message": "GET request received: Fetching all fighting characters.",
+		"timestamp": "2026-12-02 06:27:37"
+	},
+	{
+		"level": "DEBUG",
+		"source": "com.mellado.janken.jankenwebsite.controller.FightingGameController.getAllFightingGames()",
+		"message": "Fetched 2 fighting games from the database.",
+		"timestamp": "2026-12-02 06:27:37"
+	},
+	{
+		"level": "DEBUG",
+		"source": "com.mellado.janken.jankenwebsite.controller.FightingGameController.getAllFightingGames()",
+		"message": "Fetched 2 fighting games from the database.",
+		"timestamp": "2026-12-02 06:27:37"
+	},
+	{
+		"level": "INFO",
+		"source": "com.mellado.janken.jankenwebsite.controller.FightingGameController.getAllFightingGames()",
+		"message": "Successfully retrieved fighting games, sending response.",
+		"timestamp": "2026-12-02 06:27:37"
+	},
+	{
+		"level": "INFO",
+		"source": "com.mellado.janken.jankenwebsite.controller.FightingGameController.getAllFightingGames()",
+		"message": "Successfully retrieved fighting games, sending response.",
+		"timestamp": "2026-12-02 06:27:37"
+	},
+	{
+		"level": "DEBUG",
+		"source": "com.mellado.janken.jankenwebsite.controller.FightingCharacterController.getAllFightingCharacters()",
+		"message": "Fetched 3 fighting characters from the database.",
+		"timestamp": "2026-12-02 06:27:37"
+	},
+	{
+		"level": "DEBUG",
+		"source": "com.mellado.janken.jankenwebsite.controller.FightingCharacterController.getAllFightingCharacters()",
+		"message": "Fetched 3 fighting characters from the database.",
+		"timestamp": "2026-12-02 06:27:37"
+	},
+	{
+		"level": "INFO",
+		"source": "com.mellado.janken.jankenwebsite.controller.FightingCharacterController.getAllFightingCharacters()",
+		"message": "Successfully retrieved fighting characters, sending response.",
+		"timestamp": "2026-12-02 06:27:37"
+	},
+	{
+		"level": "INFO",
+		"source": "com.mellado.janken.jankenwebsite.controller.FightingCharacterController.getAllFightingCharacters()",
+		"message": "Successfully retrieved fighting characters, sending response.",
+		"timestamp": "2026-12-02 06:27:37"
+	},
+	{
+		"level": "INFO",
+		"source": "com.mellado.janken.jankenwebsite.controller.GlossaryTermController.getAllGlossaryTerms()",
+		"message": "GET request received: Fetching all glossary terms.",
+		"timestamp": "2026-12-02 06:27:38"
+	},
+	{
+		"level": "INFO",
+		"source": "com.mellado.janken.jankenwebsite.controller.GlossaryTermController.getAllGlossaryTerms()",
+		"message": "GET request received: Fetching all glossary terms.",
+		"timestamp": "2026-12-02 06:27:38"
+	},
+	{
+		"level": "DEBUG",
+		"source": "com.mellado.janken.jankenwebsite.controller.GlossaryTermController.getAllGlossaryTerms()",
+		"message": "Fetched 5 glossary terms from the Janken database.",
+		"timestamp": "2026-12-02 06:27:38"
+	},
+	{
+		"level": "DEBUG",
+		"source": "com.mellado.janken.jankenwebsite.controller.GlossaryTermController.getAllGlossaryTerms()",
+		"message": "Fetched 5 glossary terms from the Janken database.",
+		"timestamp": "2026-12-02 06:27:38"
+	},
+	{
+		"level": "INFO",
+		"source": "com.mellado.janken.jankenwebsite.controller.GlossaryTermController.getAllGlossaryTerms()",
+		"message": "Successfully retrieved glossary terms, sending response.",
+		"timestamp": "2026-12-02 06:27:38"
+	},
+	{
+		"level": "INFO",
+		"source": "com.mellado.janken.jankenwebsite.controller.GlossaryTermController.getAllGlossaryTerms()",
+		"message": "Successfully retrieved glossary terms, sending response.",
+		"timestamp": "2026-12-02 06:27:38"
+	},
+	{
+		"level": "INFO",
+		"source": "com.mellado.janken.jankenwebsite.controller.ArticleController.getAllArticles()",
+		"message": "GET request received: Fetching all articles.",
+		"timestamp": "2026-12-02 06:27:39"
+	},
+	{
+		"level": "INFO",
+		"source": "com.mellado.janken.jankenwebsite.controller.ArticleController.getAllArticles()",
+		"message": "GET request received: Fetching all articles.",
+		"timestamp": "2026-12-02 06:27:39"
+	},
+	{
+		"level": "DEBUG",
+		"source": "com.mellado.janken.jankenwebsite.controller.ArticleController.getAllArticles()",
+		"message": "Fetched 6 articles from the Janken database.",
+		"timestamp": "2026-12-02 06:27:39"
+	},
+	{
+		"level": "INFO",
+		"source": "com.mellado.janken.jankenwebsite.controller.ArticleController.getAllArticles()",
+		"message": "Successfully retrieved articles, sending response.",
+		"timestamp": "2026-12-02 06:27:39"
+	},
+	{
+		"level": "DEBUG",
+		"source": "com.mellado.janken.jankenwebsite.controller.ArticleController.getAllArticles()",
+		"message": "Fetched 6 articles from the Janken database.",
+		"timestamp": "2026-12-02 06:27:39"
+	},
+	{
+		"level": "INFO",
+		"source": "com.mellado.janken.jankenwebsite.controller.ArticleController.getAllArticles()",
+		"message": "Successfully retrieved articles, sending response.",
+		"timestamp": "2026-12-02 06:27:39"
+	}

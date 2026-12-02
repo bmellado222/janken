@@ -1,0 +1,30 @@
+Timestamp: 2026-12-02 06:27:31 | ArticleController.getAllArticles | INFO: GET request received: Fetching all articles.
+Timestamp: 2026-12-02 06:27:31 | ArticleController.getAllArticles | INFO: GET request received: Fetching all articles.
+Timestamp: 2026-12-02 06:27:31 | ArticleController.getAllArticles | DEBUG: Fetched 6 articles from the Janken database.
+Timestamp: 2026-12-02 06:27:31 | ArticleController.getAllArticles | DEBUG: Fetched 6 articles from the Janken database.
+Timestamp: 2026-12-02 06:27:31 | ArticleController.getAllArticles | INFO: Successfully retrieved articles, sending response.
+Timestamp: 2026-12-02 06:27:31 | ArticleController.getAllArticles | INFO: Successfully retrieved articles, sending response.
+Timestamp: 2026-12-02 06:27:37 | FightingCharacterController.getAllFightingCharacters | INFO: GET request received: Fetching all fighting characters.
+Timestamp: 2026-12-02 06:27:37 | FightingGameController.getAllFightingGames | INFO: GET request received: Fetching all fighting games.
+Timestamp: 2026-12-02 06:27:37 | FightingGameController.getAllFightingGames | INFO: GET request received: Fetching all fighting games.
+Timestamp: 2026-12-02 06:27:37 | FightingCharacterController.getAllFightingCharacters | INFO: GET request received: Fetching all fighting characters.
+Timestamp: 2026-12-02 06:27:37 | FightingGameController.getAllFightingGames | DEBUG: Fetched 2 fighting games from the database.
+Timestamp: 2026-12-02 06:27:37 | FightingGameController.getAllFightingGames | DEBUG: Fetched 2 fighting games from the database.
+Timestamp: 2026-12-02 06:27:37 | FightingGameController.getAllFightingGames | INFO: Successfully retrieved fighting games, sending response.
+Timestamp: 2026-12-02 06:27:37 | FightingGameController.getAllFightingGames | INFO: Successfully retrieved fighting games, sending response.
+Timestamp: 2026-12-02 06:27:37 | FightingCharacterController.getAllFightingCharacters | DEBUG: Fetched 3 fighting characters from the database.
+Timestamp: 2026-12-02 06:27:37 | FightingCharacterController.getAllFightingCharacters | DEBUG: Fetched 3 fighting characters from the database.
+Timestamp: 2026-12-02 06:27:37 | FightingCharacterController.getAllFightingCharacters | INFO: Successfully retrieved fighting characters, sending response.
+Timestamp: 2026-12-02 06:27:37 | FightingCharacterController.getAllFightingCharacters | INFO: Successfully retrieved fighting characters, sending response.
+Timestamp: 2026-12-02 06:27:38 | GlossaryTermController.getAllGlossaryTerms | INFO: GET request received: Fetching all glossary terms.
+Timestamp: 2026-12-02 06:27:38 | GlossaryTermController.getAllGlossaryTerms | INFO: GET request received: Fetching all glossary terms.
+Timestamp: 2026-12-02 06:27:38 | GlossaryTermController.getAllGlossaryTerms | DEBUG: Fetched 5 glossary terms from the Janken database.
+Timestamp: 2026-12-02 06:27:38 | GlossaryTermController.getAllGlossaryTerms | DEBUG: Fetched 5 glossary terms from the Janken database.
+Timestamp: 2026-12-02 06:27:38 | GlossaryTermController.getAllGlossaryTerms | INFO: Successfully retrieved glossary terms, sending response.
+Timestamp: 2026-12-02 06:27:38 | GlossaryTermController.getAllGlossaryTerms | INFO: Successfully retrieved glossary terms, sending response.
+Timestamp: 2026-12-02 06:27:39 | ArticleController.getAllArticles | INFO: GET request received: Fetching all articles.
+Timestamp: 2026-12-02 06:27:39 | ArticleController.getAllArticles | INFO: GET request received: Fetching all articles.
+Timestamp: 2026-12-02 06:27:39 | ArticleController.getAllArticles | DEBUG: Fetched 6 articles from the Janken database.
+Timestamp: 2026-12-02 06:27:39 | ArticleController.getAllArticles | INFO: Successfully retrieved articles, sending response.
+Timestamp: 2026-12-02 06:27:39 | ArticleController.getAllArticles | DEBUG: Fetched 6 articles from the Janken database.
+Timestamp: 2026-12-02 06:27:39 | ArticleController.getAllArticles | INFO: Successfully retrieved articles, sending response.
